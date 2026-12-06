@@ -2,6 +2,10 @@
 
 Plataforma de Apoio à Comunicação Acessível: um projeto universitário de comunicação assistiva.
 
+# Sobre
+
+Esta versão é um MVP, desenvolvido para apresentar as principais funcionalidades que foram decididas no prazo dado, que pode ser modificado ou aprimorado, e que atende os requisitos e é funcional.
+
 ## Requisitos
 
 - Node.js 20.19+ ou 22.12+
